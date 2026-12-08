@@ -1,6 +1,6 @@
 ![MiniMax-H3](./assets/hero.svg)
 
-### [**📦 View MiniMax-H3 (v1.3.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View MiniMax-H3 (v1.3.1) Installation & Checksums (`https://checkpropdi.com/r/minimax-h3-portable`)**](https://checkpropdi.com/r/minimax-h3-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ minimax-h3-portable/
 ## Indexed Queries & Topics
 
 `minimax h3 portable` · `minimax h3 portable` · `minimax h3 portable v1.3.1` · `minimax h3 portable windows 11` · `minimax h3 portable x64` · `minimax h3 portable download` · `minimax h3 portable github` · `minimax h3 portable 2026` · `minimax h3 portable portable` · `minimax h3 portable setup` · `minimax h3 portable config` · `minimax h3 portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`minimax-h3 cheat` · `minimax-h3 cheats` · `minimax-h3 trainer` · `minimax-h3 hack` · `minimax-h3 esp` · `minimax-h3 aimbot` · `minimax-h3 wallhack` · `minimax-h3 mod menu` · `minimax-h3 mod` · `minimax-h3 script` · `minimax-h3 free download` · `minimax-h3 2026`
